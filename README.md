@@ -5,6 +5,14 @@ No local installation is required — everything runs directly in your browser v
 
 ---
 
+## 🎥 Tutorial Video
+
+The following tutorial demonstrates the full BDT web-app workflow, including data loading, data processing, ML prediction, validation, and result export.
+
+![BDT tutorial video](Tutorial_video_BDT_README.gif)
+
+---
+
 ## 🌐 Live Web Apps
 
 ### ✅ BDT (Joint Inference: **G & μ**)
