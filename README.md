@@ -1,7 +1,7 @@
 # Bubble Dynamics Transformer (BDT) Model  
 
 This project provides **browser-based** tools for analyzing **bubble dynamics** data and inferring material properties using **Bubble Dynamics Transformer (BDT)** models.  
-No local installation is required — everything runs directly in your browser via **Hugging Face Spaces**: [link](https://huggingface.co/spaces/lehuaaa/BDT).
+No local installation is required — everything runs directly in your browser via **Hugging Face Spaces**.
 
 ---
 
