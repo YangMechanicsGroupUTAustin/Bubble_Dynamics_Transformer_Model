@@ -16,7 +16,7 @@ The following tutorial demonstrates the full BDT web-app workflow, including dat
 ## 🌐 Live Web Apps
 
 ### ✅ BDT (Joint Inference: **G & μ**)
-**Link:** https://huggingface.co/spaces/lehuaaa/BDT  
+**Link:** [Open BDT web app](https://huggingface.co/spaces/lehuaaa/BDT)  
 
 - Predicts **shear modulus** \(G\) and **viscosity** \(\mu\)
 - Includes data processing, ML inference, validation, and export
@@ -24,7 +24,7 @@ The following tutorial demonstrates the full BDT web-app workflow, including dat
 ---
 
 ### ✅ BDT — Viscosity Only (Inference: **μ only**)
-**Link:** https://huggingface.co/spaces/lehuaaa/BDT_Viscosity_Only  
+**Link:** [Open BDT viscosity-only web app](https://huggingface.co/spaces/lehuaaa/BDT_Viscosity_Only)  
 
 - Predicts **viscosity** \(\mu\) only  
 - \(G\) is treated as a constant in this version (model/app workflow)
@@ -46,8 +46,8 @@ The following tutorial demonstrates the full BDT web-app workflow, including dat
 ### 1) Open a Web App
 Choose the correct platform:
 
-- **BDT (G & μ):** https://huggingface.co/spaces/lehuaaa/BDT  
-- **BDT_Viscosity_Only (μ only):** https://huggingface.co/spaces/lehuaaa/BDT_Viscosity_Only  
+- **BDT (G & μ):** [Open BDT web app](https://huggingface.co/spaces/lehuaaa/BDT)  
+- **BDT_Viscosity_Only (μ only):** [Open BDT viscosity-only web app](https://huggingface.co/spaces/lehuaaa/BDT_Viscosity_Only)  
 
 ---
 
@@ -78,7 +78,7 @@ Navigate to **🤖 ML Prediction** and upload the trained model.
 
 The trained models are hosted in this GitHub repo:
 
-👉 **BubbleDynamicsModel:** https://github.com/MechML-YangGroup/BubbleDynamicsModel  
+👉 **BubbleDynamicsModel:** [Model repository](https://github.com/MechML-YangGroup/BubbleDynamicsModel)  
 
 Inside that repository:
 
@@ -168,7 +168,7 @@ lambda_max_mean   = [ ... ]
 
 The training repository includes **test data** for quick verification:
 
-👉 https://github.com/MechML-YangGroup/BubbleDynamicsModel  
+👉 [Model repository](https://github.com/YangMechanicsGroupUTAustin/Bubble_Dynamics_Transformer_Model)  
 
 Users can upload the provided test `.mat` file(s) into the web app to run the full workflow:
 **Data Loading → Processing → Prediction → Validation → Export**
@@ -210,7 +210,7 @@ If using SavedModel:
 
 ## 📌 Model Repository (Training + Test Data)
 
-👉 https://github.com/MechML-YangGroup/BubbleDynamicsModel  
+👉 [Model repository](https://github.com/MechML-YangGroup/BubbleDynamicsModel)  
 
 - `BDT/` → joint inference model (**G & μ**)  
 - `BDT_viscosity_only/` → viscosity-only model (**μ**)  
@@ -218,5 +218,16 @@ If using SavedModel:
 
 ---
 
+## 📖 Citation
+If you use this code, model, or web platform in your research, please cite:
+
+1. Bu, L.; Yu, Z.; Lin, S.; Fuhg, J. N.; Yang, J. *Bubble Dynamics Transformer: Microrheology at Ultra-High Strain Rates*. arXiv preprint arXiv:2506.11936, 2025.  
+   https://arxiv.org/abs/2506.11936
+
+---
+
 ## 📬 Contact
-For questions, bug reports, or collaboration, please contact the maintainers from **MechML – Yang Research Group**.
+For questions, bug reports, or collaboration, please contact:
+
+- **Lehu Bu:** lhbu@utexas.edu  
+- **Prof. Jin Yang:** jin.yang@austin.utexas.edu
